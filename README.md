@@ -1,2 +1,3 @@
-# hyper-bug-tracker-henq
-Automated issue comment bot repository
+# Hyper Bug Tracker Henq
+
+Automated issue comment bot repository.
